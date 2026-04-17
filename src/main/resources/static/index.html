@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodePool AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="logo">
+            <div class="logo-box">
+                <img src="Deadpool.png" class="logo-img" alt="CodePool Logo">
+            </div>
+            <span>CODEPOOL</span>
+        </div>
+
+        <button onclick="newChat()">+ New Chat</button>
+
+        <div id="chatList"></div>
+    </div>
+
+    <!-- MAIN AREA -->
+    <div class="main">
+
+        <div class="header">
+            <div class="logo-box header-logo-box">
+                <img src="Deadpool.png" class="logo-img header-logo-img" alt="CodePool Logo">
+            </div>
+            <span>CODEPOOL</span>
+        </div>
+
+        <div id="chat-box" class="chat-box"></div>
+
+        <div class="input-area">
+            <input id="user-input" placeholder="Ask CodePool..." />
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
